@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+  <title>Frontend Mentor | Blog preview card</title>
+  
+  <!-- Correct Font Embedding Structure -->
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
+  <link href="https://googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+
+  <style>
+  
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Figtree', sans-serif;
+      background-color: hsl(47, 88%, 63%);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      padding: 24px;
+    }
+
+    .card {
+      background-color: hsl(0, 0%, 100%);
+      max-width: 384px;
+      width: 100%;
+      border: 1px solid hsl(0, 0%, 7%);
+      border-radius: 20px;
+      padding: 24px;
+      box-shadow: 8px 8px 0px 0px hsl(0, 0%, 7%);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .card:hover {
+      transform: translate(-4px, -4px);
+      box-shadow: 12px 12px 0px 0px hsl(0, 0%, 7%);
+      cursor: pointer;
+    }
+
+    .card-illustration {
+      width: 100%;
+      border-radius: 10px;
+      display: block;
+      margin-bottom: 24px;
+    }
+
+    .card-content {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+   
+    .badge {
+      background-color: hsl(47, 88%, 63%);
+      color: hsl(0, 0%, 7%);
+      font-weight: 800;
+      font-size: 0.875rem;
+      padding: 4px 12px;
+      border-radius: 4px;
+      width: fit-content;
+    }
+
+    .publish-date {
+      font-size: 0.875rem;
+      color: hsl(0, 0%, 7%);
+      font-weight: 500;
+    }
+
+   
+    .card-title {
+      font-size: 1.5rem;
+      font-weight: 800;
+      color: hsl(0, 0%, 7%);
+      text-decoration: none;
+      transition: color 0.2s ease;
+    }
+
+    .card:hover .card-title {
+      color: hsl(47, 88%, 63%);
+    }
+
+    .card-description {
+      font-size: 1rem;
+      color: hsl(0, 0%, 50%);
+      line-height: 1.5;
+    }
+
+  
+    .author-section {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-top: 12px;
+    }
+
+    .avatar {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+    }
+
+    .author-name {
+      font-weight: 800;
+      font-size: 0.875rem;
+      color: hsl(0, 0%, 7%);
+    }
+
+   
+    .attribution {
+      font-size: 0.6875rem;
+      text-align: center;
+      margin-top: 24px;
+    }
+
+    .attribution a {
+      color: hsl(228, 45%, 44%);
+      font-weight: 700;
+    }
+  </style>
+</head>
+<body>
+
+  <main class="card">
+    <img class="card-illustration" src="illustration-article.svg" alt="Blog post graphic architecture geometry design">
+    
+    <div class="card-content">
+      <span class="badge">Learning</span>
+      <p class="publish-date">Published 21 Dec 2023</p>
+      <a href="#" class="card-title">HTML & CSS foundations</a>
+      <p class="card-description">These languages are the backbone of every website, defining structure, content, and presentation.</p>
+      
+      <div class="author-section">
+        <img class="avatar" src="image-avatar.webp" alt="Greg Hooper avatar headshot">
+        <span class="author-name">Greg Hooper</span>
+      </div>
+    </div>
+  </main>
+
+  <footer class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank" rel="noopener">Frontend Mentor</a>. 
+    Coded by <a href="#">TimoriGold</a>.
+  </footer>
+
+</body>
+</html>
